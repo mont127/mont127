@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I build tools I wish existed, mostly systems-level software for macOS, and I'm working toward a career in cybersecurity.
+I build tools I wish existed, mostly systems-level software for macOS, and I'm working toward a career in cybersecurity. / IT
 
 ### What I'm working on
 - **[MacNdCheese](https://github.com/mont127/MacNdCheese)**: run most Steam games on macOS, with Epic Games support. Ask me about it!
