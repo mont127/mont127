@@ -21,7 +21,7 @@ I build tools I wish existed, mostly systems-level software for macOS, and I'm w
 
 ### How to reach me
 - Discord: `mont12`
-- Email: deepwokenpersona [at] gmail [dot] com
+- Email: deepwokenpersona@gmail.com
 - Pronouns: he/him
 
 ### What I've learned
